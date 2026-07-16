@@ -28,13 +28,8 @@ The design follows a modular structural architecture split into distinct functio
 
 ```text
 ├── rtl/                  # Verilog source code
-│   ├── top_digital_clock.v
+│   ├── digital_clock.v
 │   ├── clock_divider.v
-│   ├── time_counter.v
-│   ├── debounce.v
-│   └── seven_seg_controller.v
 ├── constraints/          # Target hardware constraints
 │   └── basys3_constraints.xdc
-├── sim/                  # Testbench and simulation configurations
-│   └── tb_top_digital_clock.v
 └── README.md
